@@ -26,3 +26,17 @@ Courses are split into three categories:
   * Every unassigned course. Access using `/course/unassigned/`
 * Specific courses
   * A single, specific course by schedule number. Access using `/course/{schedule_number}`
+
+# Subject
+
+**Endpoint:** `/subject`
+
+**HTTP Type:** `GET`
+
+**Summary:** Gets all courses matching a subject in the database.
+
+**Parameters:**
+
+Required: `subject`
+
+Optional: None
